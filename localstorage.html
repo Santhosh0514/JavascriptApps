@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Storage Example</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        localstorage.setitem("userid",1234);
+        const uid = localstorage.getitem("userid");
+        document.getElementById("demo").innerHTML =`
+        userid:${uid}`;
+    </script>
+</body>
+</html>
